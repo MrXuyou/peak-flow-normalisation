@@ -1,0 +1,13 @@
+filename,bytes,sha256,url
+DEMO_E.xpt,3498080,02b8e97703d04bc99769c751881bece51ac9ba68cf18a2992a45d3bdfb856147,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.xpt
+DEMO_F.xpt,3631600,78c4d4a6e5eafa9da3bbb24a90d140fef5d8c0cda932a7ff8ee609288d4fae07,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt
+DEMO_G.xpt,3753760,eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.xpt
+MCQ_E.xpt,7127840,dfbe11c6b036ec4e79aeba7805833fc4951c74662a9510066c3a93932f6990e6,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.xpt
+MCQ_F.xpt,6562720,c2f0f9223c6a9e38e5bf6d26501c4b11d3cfd97b82db46e1c9c266f24761c457,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/MCQ_F.xpt
+MCQ_G.xpt,6905520,7538eb86c72b81fd5e76b56120fcb068ed38149d44650e9e750670ad58658d52,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MCQ_G.xpt
+SPXRAW_E.zip,12645987,190f2e8bfc82f0b5a3bf7ba1277cdab34a9ea3fea3b8be5ca8a9ecee8c957a2e,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/SPXRAW_E.zip
+SPXRAW_F.zip,12967647,e266b2a1d3ad7cb705f2560851e42560381c5f4697f626d1ce78170c5cb4d706,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SPXRAW_F.zip
+SPXRAW_G.zip,12847444,e10fda23ead8cb7efcbc6169b03f4ecc1b952de7c2cf380f84cadcc290f7b3ae,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SPXRAW_G.zip
+SPX_E.xpt,2841920,88b4012ccd64f3f276f1afe64feddc26705f62891e0fdd3f16ea36d68dcefe03,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/SPX_E.xpt
+SPX_F.xpt,3007360,99477440c27a4b4423a47bf42632a14fca3281545e42937fc42e0523f0abbcfb,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SPX_F.xpt
+SPX_G.xpt,2751120,58177b07ad94a2c005b0c9494cddb82fc94ec8f5c6c13a91b83da035f20770d9,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SPX_G.xpt
